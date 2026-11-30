@@ -1,0 +1,100 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>خطاب الالتزام بالسرية · ورك ويل</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet"><style>@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0}
+body{font-family:"IBM Plex Sans Arabic",sans-serif;color:#2B2D2F;font-size:11pt;line-height:1.72}
+.pg{width:210mm;min-height:297mm;padding:14mm 20mm 14mm;position:relative}
+.top{display:flex;justify-content:space-between;align-items:flex-end}
+.hr .ar{font-size:18pt;font-weight:700;color:#2F5F5B;line-height:1.2}
+.hr .en{font-size:8.5pt;font-weight:600;letter-spacing:.42em;direction:ltr;text-align:right;color:#8A8F93;margin-top:2px}
+.hl{display:grid;grid-template-columns:auto auto;column-gap:10px;row-gap:1px;font-size:9.5pt;line-height:1.8;color:#6B7075}
+.hl b{font-weight:600;color:#2B2D2F}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.rule{border-top:1px solid #CFC8BC;margin:12px 0 0}
+.subj{margin:14px 0 4px;font-weight:700;font-size:12pt;color:#2F5F5B}
+h1{font-size:14pt;color:#1F6F6B;margin:12px 0 4px}
+.sub{font-weight:700;margin:4px 0 10px}
+h2{font-size:11pt;font-weight:600;color:#2F5F5B;margin:11px 0 2px}
+ol{padding-inline-start:20px}li{margin:2px 0}
+.fill{display:inline-block;min-width:45mm;border-bottom:1px dotted #9aa}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.box{border:1px solid #D8D2C7;border-radius:6px;padding:12px 14px;font-size:10.5pt;line-height:1.9}
+.box.c{border-color:#D8D2C7}
+.box b{color:#2F5F5B;font-weight:600}
+.seal{display:flex;align-items:center;gap:8px;margin-top:2px;font-size:8.5pt;color:#8A8F93;font-weight:400}
+.sgn{display:flex;align-items:center;gap:10px;line-height:1}.sgn .lbl{font-size:10.5pt}.mo{font-family:Allura,cursive;font-size:25pt;letter-spacing:.06em;color:#2F5F5B;direction:ltr;transform:rotate(-4deg);display:inline-block;padding:4px 6px 0}
+.to{font-size:12pt;margin-top:4px}.to b{color:#2B2D2F}
+.foot{position:absolute;bottom:9mm;left:20mm;right:20mm;border-top:1px solid #E3DED5;padding-top:6px;display:flex;justify-content:space-between;font-size:8pt;color:#8A8F93}
+
+@media screen{html{background:#EFEBE4}body{padding:0}
+.bar{position:sticky;top:0;z-index:5;background:#FBF8F3;border-bottom:1px solid #E3DED5;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:13px}
+.bar .t{color:#2F5F5B;font-weight:700;font-size:13px}
+.btn{background:#2F5F5B;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.wrap{padding:12px 8px 40px;overflow:hidden}body{overflow-x:hidden}
+.sheet{width:210mm;background:#fff;box-shadow:0 2px 18px rgba(0,0,0,.08);transform-origin:top right;margin-inline-start:auto;margin-inline-end:auto}.pg{background:#fff}
+.ask{max-width:420px;margin:18px auto 0;background:#fff;border:1px solid #E3DED5;border-radius:10px;padding:16px;font-size:14px;display:none}
+.ask input{width:100%;margin:8px 0 10px;padding:10px;border:1px solid #CFC8BC;border-radius:8px;font:15px "IBM Plex Sans Arabic",sans-serif}
+.ask label{margin-inline-end:14px;display:inline-flex;align-items:center;gap:6px}.ask input[type=radio]{width:auto;margin:0}}
+@media print{.bar,.ask{display:none!important}.wrap{padding:0}.sheet{transform:none!important;box-shadow:none}}
+</style></head><body>
+<div class="bar"><span class="t">ورك ويل · خطاب الالتزام بالسرية</span><button class="btn" onclick="window.print()">تحميل PDF</button></div>
+<div class="ask" id="ask"><b>اكتب اسمك كما ورد في الطلب</b><input id="nm" placeholder="الاسم الكامل"><div><label><input type="radio" name="g" value="m"> المكرم</label><label><input type="radio" name="g" value="f"> المكرمة</label></div><button class="btn" style="margin-top:10px;width:100%" onclick="useName()">عرض الخطاب</button></div>
+<div class="wrap"><div class="sheet" id="sheet"><div class="pg">
+<div class="top">
+ <div class="hr"><svg viewBox="0 0 120 34" width="58" style="color:#B8975A;direction:ltr;display:block;margin-bottom:6px"><path d="M4 18 L12 6 L20 28 L28 6 L36 22 Q42 18 52 18 L106 18" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="18" r="4.5" fill="currentColor"/></svg><div class="ar">ورك ويل</div><div class="en">WORKWELL</div></div>
+ <div class="hl"><span>الرقم</span><b class="ltr">WW-{{ORDER}}</b><span>التاريخ</span><b>{{HDATE}} هـ</b><span>الموافق</span><b>{{DATE}} م</b></div>
+</div>
+<div class="rule"></div>
+<p class="subj">الموضوع: الالتزام بالسرية وعدم الإفصاح</p>
+<p class="to">{{HON}} / <b>{{NAME}}</b> &nbsp;{{RESP}}</p>
+<p>السلام عليكم ورحمة الله وبركاته، وبعد:</p>
+<p>إشارةً إلى طلبكم رقم ({{ORDER}}) لخدمة «{{SERVICE}}» لدى ورك ويل، نشكر لكم ثقتكم، ونؤكد التزامنا التام بسرية جميع الملفات والبيانات التي تزودوننا بها، وذلك وفق البنود الآتية:</p>
+<h2>أولًا: المعلومات السرية</h2>
+<p>يُقصد بها كل ملف أو بيان أو مستند تُرسلونه لتنفيذ الطلب، وكل ما ينتج عنه من ملفات وأنظمة.</p>
+<h2>ثانيًا: التزامات ورك ويل</h2>
+<ol>
+<li>عدم الإفصاح عن أي معلومة سرية لأي طرف ثالث.</li>
+<li>استخدام المعلومات لتنفيذ الطلب فقط، وعدم عرضها أو استخدامها بأي شكل آخر إلا بإذن كتابي منكم.</li>
+<li>قصر الاطلاع على المعلومات على ممثل ورك ويل الموقّع على هذا الخطاب.</li>
+<li>حذف جميع نسخ الملفات خلال أربعة عشر (14) يومًا من تاريخ التسليم، وإشعاركم بذلك، ما لم تطلبوا خلاف ذلك كتابيًا.</li>
+</ol>
+<h2>ثالثًا: إقرار العميل</h2>
+<ol>
+<li>بأن له الحق في مشاركة الملفات والبيانات المرسلة.</li>
+<li>بالمحافظة على سرية رابط رفع الملفات الخاص به، وعدم مشاركته.</li>
+<li>بأن موافقته الإلكترونية على هذا الخطاب، بالرد بعبارة «أوافق» أو بالتوقيع أدناه، تُعد موافقة معتمدة وملزمة.</li>
+</ol>
+<h2>رابعًا: المدة والنظام</h2>
+<p>يسري هذا الالتزام من تاريخ الخطاب، ولا ينتهي بانتهاء الخدمة، ويخضع لأنظمة المملكة العربية السعودية، ومنها نظام حماية البيانات الشخصية.</p>
+<p style="margin-top:12px;text-align:center;font-weight:600">وتفضلوا بقبول فائق الاحترام والتقدير</p>
+<div class="sig">
+ <div class="box"><b>عن ورك ويل</b><br>يمثلها: موضي الربيعان<br>الصفة: المدير العام<br><div class="sgn"><span class="lbl">التوقيع:</span><span class="mo">MOUDHI</span></div><div class="seal"><svg viewBox="0 0 120 34" width="40" style="color:#B8975A;direction:ltr"><path d="M4 18 L12 6 L20 28 L28 6 L36 22 Q42 18 52 18 L106 18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="18" r="5" fill="currentColor"/></svg><span>موقّع إلكترونيًا · {{DATE}}</span></div></div>
+ <div class="box c"><b>موافقة العميل</b><br>الاسم: <span class="fill" style="min-width:40mm">{{NAME}}</span><br>التاريخ: <span class="fill" style="min-width:40mm"></span><br>التوقيع أو الرد بـ«أوافق»: <span class="fill" style="min-width:22mm"></span></div>
+</div>
+<div class="foot"><span>ورك ويل · منشأة سعودية · السجل التجاري <span class="ltr">{{CR}}</span></span><span>الرياض، المملكة العربية السعودية</span><span class="ltr">salla.sa/workwell</span></div>
+</div></div></div>
+<script>
+(function(){
+var P={};var h=decodeURIComponent((location.hash||'').replace(/^#/,'').replace(/\+/g,' '));
+h.split('&').forEach(function(kv){var i=kv.indexOf('=');if(i>0)P[kv.slice(0,i).trim()]=kv.slice(i+1).trim();else if(/^\d+$/.test(kv.trim()))P.o=kv.trim();});
+var now=new Date(),D;
+if(P.d&&/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(P.d)){var a=P.d.split('/');D=new Date(+a[2],+a[1]-1,+a[0]);}else D=now;
+var p2=function(n){return (n<10?'0':'')+n};
+var greg=p2(D.getDate())+'/'+p2(D.getMonth()+1)+'/'+D.getFullYear();
+var hij='';try{var f=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'2-digit',month:'2-digit',year:'numeric'}).formatToParts(D);var g={};f.forEach(function(x){g[x.type]=x.value});hij=g.day+'/'+g.month+'/'+String(g.year).replace(/\D/g,'');}catch(e){}
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var order=esc((P.o||'').replace(/\D/g,''));
+window.render=function(name,gen){
+ var hon=gen==='m'?'المكرم':gen==='f'?'المكرمة':'المكرم/ة', resp=gen==='m'?'المحترم':gen==='f'?'المحترمة':'المحترم/ة';
+ var html=document.getElementById('sheet').dataset.t||document.getElementById('sheet').innerHTML;document.getElementById('sheet').dataset.t=html;
+ var svc=esc(P.s||'');
+ html=html.replace(/لخدمة «\{\{SERVICE\}\}» /g,svc?'لخدمة «'+svc+'» ':'');
+ html=html.split('{{HON}}').join(hon).split('{{RESP}}').join(resp).split('{{NAME}}').join(esc(name)).split('{{ORDER}}').join(order||'—').split('{{SERVICE}}').join(svc).split('{{DATE}}').join(greg).split('{{HDATE}}').join(hij).split('{{CR}}').join('7029620510');
+ document.getElementById('sheet').innerHTML=html; fit();
+};
+window.useName=function(){var n=document.getElementById('nm').value.trim();if(!n)return;var g=(document.querySelector('input[name=g]:checked')||{}).value;document.getElementById('ask').style.display='none';render(n,g);};
+function fit(){var s=document.getElementById('sheet');var w=s.offsetWidth,vw=document.documentElement.clientWidth-16;var k=Math.min(1,vw/w);s.style.transform='scale('+k+')';s.style.marginRight=k<1?'0':'auto';s.parentNode.style.height=(s.offsetHeight*k+40)+'px';}
+window.addEventListener('resize',fit);
+if(P.n){render(P.n,P.g);}else{document.getElementById('ask').style.display='block';render('',P.g);}
+})();
+</script></body></html>
